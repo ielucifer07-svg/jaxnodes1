@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Jax Nodes TOS</title>
+<style>
+html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;background:#071522;color:#fff}
+#loader{position:fixed;inset:0;background:#04101b;display:flex;align-items:center;justify-content:center;flex-direction:column;z-index:9999;transition:opacity .8s}
+.spin{width:70px;height:70px;border:6px solid #345;border-top-color:#7cecff;border-radius:50%;animation:rot 1s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+canvas{position:fixed;inset:0;z-index:-1}
+.wrap{max-width:950px;margin:40px auto;padding:20px}
+.card{background:rgba(255,255,255,.08);backdrop-filter:blur(12px);border:1px solid #7cecff55;border-radius:18px;padding:22px;margin:20px 0;opacity:0;transform:translateY(30px);transition:all .8s}
+.card.show{opacity:1;transform:none}
+h1,h2{color:#7cecff}
+ul{margin:8px 0 0 20px}
+</style></head><body>
+<div id='loader'><div class='spin'></div><h1>Loading Jax Nodes...</h1></div>
+<canvas id='c'></canvas><div class='wrap'>
+<h1>📜 Jax Nodes – Terms of Service</h1><p><b>Last Updated:</b> July 14, 2026</p>
+<div class='card'><h2>1. Payments</h2><ul><li>All payments are final and non-refundable unless required by law.</li><li>Failure to pay on time may result in suspension or termination of your service.</li></ul></div><div class='card'><h2>2. Acceptable Use</h2><ul><li>Illegal activities.</li><li>DDoS attacks or malicious software.</li><li>Spam, phishing, or fraud.</li><li>Hosting unlawful content.</li></ul></div><div class='card'><h2>3. Service Availability</h2><ul><li>We aim for high uptime but cannot guarantee 100% availability.</li><li>Maintenance or outages may occur.</li></ul></div><div class='card'><h2>4. Backups</h2><ul><li>Customers are responsible for backups.</li><li>Jax Nodes is not responsible for data loss.</li></ul></div><div class='card'><h2>5. Resource Usage</h2><ul><li>Do not abuse CPU, RAM, storage, or network resources.</li></ul></div><div class='card'><h2>6. Support</h2><ul><li>Support is via our official Discord server and ticket system.</li><li>Response times may vary.</li></ul></div><div class='card'><h2>7. Account Responsibility</h2><ul><li>Keep credentials secure.</li><li>You are responsible for account activity.</li></ul></div><div class='card'><h2>8. Suspension & Termination</h2><ul><li>Services may be suspended or terminated without refund for TOS violations.</li></ul></div><div class='card'><h2>9. Changes</h2><ul><li>Terms may change at any time. Continued use means acceptance.</li></ul></div><div class='card'><h2>10. Contact</h2><ul><li>Contact us through the official Jax Nodes Discord server.</li><li>Thank you for choosing Jax Nodes!</li></ul></div></div><script>const cv=document.getElementById('c'),x=cv.getContext('2d');function r(){cv.width=innerWidth;cv.height=innerHeight}r();onresize=r;let a=[...Array(100)].map(()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,v:.4+Math.random()}));(function f(){x.clearRect(0,0,cv.width,cv.height);a.forEach(p=>{p.y-=p.v;if(p.y<0)p.y=cv.height;x.fillStyle='#7cecff';x.beginPath();x.arc(p.x,p.y,2,0,6.3);x.fill()});requestAnimationFrame(f)})();window.onload=()=>{setTimeout(()=>{loader.style.opacity=0;setTimeout(()=>loader.remove(),800)},1500)};const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}));document.querySelectorAll('.card').forEach(c=>io.observe(c));</script></body></html>
